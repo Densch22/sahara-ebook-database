@@ -42,6 +42,6 @@ Programming Language: PHP
 ## Setup
 1. Install a local PHP and MySQL environment (AMPPS Recommended).
 2. Import `tables.sql` and `data.sql` into MySQL.
-3. Configure the database connection in `index.php`.
+3. Configure the database connection in `index.php` (change the connection "localhost" if needed as well as the username and password (currently AMPPS default)).
 4. Place the PHP application in your web server directory.
 5. Open the application through your local web server.
